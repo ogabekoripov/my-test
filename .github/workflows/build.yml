@@ -25,3 +25,4 @@ jobs:
         with:
           name: my-test-apk
           path: my_test/build/app/outputs/flutter-apk/app-release.apk
+          
